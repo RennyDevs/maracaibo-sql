@@ -1,0 +1,29 @@
+[
+    {
+        "stmt": "SELECT * FROM municipalities;",
+        "header": ["id", "name"],
+        "rows": [
+            ["1", "ALMIRANTE PADILLA"],
+            ["2", "BARALT"],
+            ["3", "CABIMAS"],
+            ["4", "CATATUMBO"],
+            ["5", "COLON"],
+            ["6", "FRANCISCO J PULGAR"],
+            ["7", "INDIGENA BLVNO G"],
+            ["8", "JESUS ENRIQUE LOSSADA"],
+            ["9", "JESUS MARIA SEMPRUM"],
+            ["10", "LA CAÑADA DE URDANETA"],
+            ["11", "LAGUNILLAS"],
+            ["12", "MACHIQUES DE PERIJA"],
+            ["13", "MARA"],
+            ["14", "MARACAIBO"],
+            ["15", "MIRANDA"],
+            ["16", "ROSARIO DE PERIJA"],
+            ["17", "SAN FRANCISCO"],
+            ["18", "SANTA RITA"],
+            ["19", "SIMON BOLIVAR"],
+            ["20", "SUCRE"],
+            ["21", "VALMORE RODRIGUEZ"]
+        ]
+    }
+]

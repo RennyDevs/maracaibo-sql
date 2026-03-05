@@ -1,0 +1,265 @@
+[
+    {
+        "id": 1,
+        "name": "ALMIRANTE PADILLA",
+        "parishes": [
+            { "id": 1, "name": "ISLA DE TOAS", "municipality_id": 1 },
+            { "id": 2, "name": "MONAGAS", "municipality_id": 1 }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "BARALT",
+        "parishes": [
+            { "id": 3, "name": "GENERAL URDANETA", "municipality_id": 2 },
+            { "id": 4, "name": "LIBERTADOR", "municipality_id": 2 },
+            { "id": 5, "name": "MANUEL GUANIPA MATOS", "municipality_id": 2 },
+            { "id": 6, "name": "MARCELINO BRICE\u00d1O", "municipality_id": 2 },
+            { "id": 7, "name": "PUEBLO NUEVO", "municipality_id": 2 },
+            { "id": 8, "name": "SAN TIMOTEO", "municipality_id": 2 }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "CABIMAS",
+        "parishes": [
+            { "id": 9, "name": "AMBROSIO", "municipality_id": 3 },
+            { "id": 10, "name": "ARISTIDES CALVANI", "municipality_id": 3 },
+            { "id": 11, "name": "CARMEN HERRERA", "municipality_id": 3 },
+            { "id": 12, "name": "GERMAN RIOS LINARES", "municipality_id": 3 },
+            { "id": 13, "name": "JORGE HERNANDEZ", "municipality_id": 3 },
+            { "id": 14, "name": "LA ROSA", "municipality_id": 3 },
+            { "id": 15, "name": "PUNTA GORDA", "municipality_id": 3 },
+            { "id": 16, "name": "ROMULO BETANCOURT", "municipality_id": 3 },
+            { "id": 17, "name": "SAN BENITO", "municipality_id": 3 }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "CATATUMBO",
+        "parishes": [
+            { "id": 18, "name": "ENCONTRADOS", "municipality_id": 4 },
+            { "id": 19, "name": "UDON PEREZ", "municipality_id": 4 }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "COLON",
+        "parishes": [
+            { "id": 20, "name": "MORALITO", "municipality_id": 5 },
+            { "id": 21, "name": "SAN CARLOS DEL ZULIA", "municipality_id": 5 },
+            { "id": 22, "name": "SANTA BARBARA", "municipality_id": 5 },
+            { "id": 23, "name": "SANTA CRUZ DEL ZULIA", "municipality_id": 5 },
+            { "id": 24, "name": "URIBARRI", "municipality_id": 5 }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "FRANCISCO J PULGAR",
+        "parishes": [
+            { "id": 25, "name": "AGUSTIN CODAZZI", "municipality_id": 6 },
+            { "id": 26, "name": "CARLOS QUEVEDO", "municipality_id": 6 },
+            { "id": 27, "name": "FRANCISCO J PULGAR", "municipality_id": 6 },
+            { "id": 28, "name": "SIMON RODRIGUEZ", "municipality_id": 6 }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "INDIGENA BLVNO G",
+        "parishes": [
+            { "id": 29, "name": "ALTA GUAJIRA", "municipality_id": 7 },
+            { "id": 30, "name": "ELIAS SANCHEZ RUBIO", "municipality_id": 7 },
+            { "id": 31, "name": "GUAJIRA", "municipality_id": 7 },
+            { "id": 32, "name": "SINAMAICA", "municipality_id": 7 }
+        ]
+    },
+    {
+        "id": 8,
+        "name": "JESUS ENRIQUE LOSSADA",
+        "parishes": [
+            { "id": 33, "name": "JOSE RAMON YEPEZ", "municipality_id": 8 },
+            { "id": 34, "name": "LA CONCEPCION", "municipality_id": 8 },
+            { "id": 35, "name": "MARIANO PARRA LEON", "municipality_id": 8 },
+            { "id": 36, "name": "SAN JOSE", "municipality_id": 8 }
+        ]
+    },
+    {
+        "id": 9,
+        "name": "JESUS MARIA SEMPRUM",
+        "parishes": [
+            { "id": 37, "name": "BARI", "municipality_id": 9 },
+            { "id": 38, "name": "JESUS MARIA SEMPRUN", "municipality_id": 9 }
+        ]
+    },
+    {
+        "id": 10,
+        "name": "LA CA\u00d1ADA DE URDANETA",
+        "parishes": [
+            { "id": 39, "name": "ANDRES BELLO", "municipality_id": 10 },
+            { "id": 40, "name": "CHIQUINQUIRA", "municipality_id": 10 },
+            { "id": 41, "name": "CONCEPCION", "municipality_id": 10 },
+            { "id": 42, "name": "EL CARMELO", "municipality_id": 10 },
+            { "id": 43, "name": "POTRERITOS", "municipality_id": 10 }
+        ]
+    },
+    {
+        "id": 11,
+        "name": "LAGUNILLAS",
+        "parishes": [
+            { "id": 44, "name": "ALONSO DE OJEDA", "municipality_id": 11 },
+            { "id": 45, "name": "CAMPO LARA", "municipality_id": 11 },
+            { "id": 46, "name": "EL DANTO", "municipality_id": 11 },
+            { "id": 47, "name": "ELEAZAR LOPEZ C", "municipality_id": 11 },
+            { "id": 48, "name": "LIBERTAD", "municipality_id": 11 },
+            { "id": 49, "name": "VENEZUELA", "municipality_id": 11 }
+        ]
+    },
+    {
+        "id": 12,
+        "name": "MACHIQUES DE PERIJA",
+        "parishes": [
+            {
+                "id": 50,
+                "name": "PQ.BARTOLOME DE LAS CASAS",
+                "municipality_id": 12
+            },
+            { "id": 51, "name": "LIBERTAD", "municipality_id": 12 },
+            { "id": 52, "name": "RIO NEGRO", "municipality_id": 12 },
+            { "id": 53, "name": "SAN JOSE DE PERIJA", "municipality_id": 12 }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "MARA",
+        "parishes": [
+            { "id": 54, "name": "LA SIERRITA", "municipality_id": 13 },
+            { "id": 55, "name": "LAS PARCELAS", "municipality_id": 13 },
+            { "id": 56, "name": "LUIS DE VICENTE", "municipality_id": 13 },
+            { "id": 57, "name": "MONS.MARCOS SERGIO G", "municipality_id": 13 },
+            { "id": 58, "name": "RICAURTE", "municipality_id": 13 },
+            { "id": 59, "name": "SAN RAFAEL", "municipality_id": 13 },
+            { "id": 60, "name": "TAMARE", "municipality_id": 13 }
+        ]
+    },
+    {
+        "id": 14,
+        "name": "MARACAIBO",
+        "parishes": [
+            {
+                "id": 61,
+                "name": "ANTONIO BORJAS ROMERO",
+                "municipality_id": 14
+            },
+            { "id": 62, "name": "BOLIVAR", "municipality_id": 14 },
+            { "id": 63, "name": "CACIQUE MARA", "municipality_id": 14 },
+            {
+                "id": 64,
+                "name": "CARACCIOLO PARRA PEREZ",
+                "municipality_id": 14
+            },
+            { "id": 65, "name": "CECILIO ACOSTA", "municipality_id": 14 },
+            { "id": 66, "name": "CHIQUINQUIRA", "municipality_id": 14 },
+            { "id": 67, "name": "COQUIVACOA", "municipality_id": 14 },
+            { "id": 68, "name": "CRISTO DE ARANZA", "municipality_id": 14 },
+            {
+                "id": 69,
+                "name": "FRANCISCO EUGENIO BUSTAMANTE",
+                "municipality_id": 14
+            },
+            { "id": 70, "name": "IDELFONSO VASQUEZ", "municipality_id": 14 },
+            { "id": 71, "name": "JUANA DE AVILA", "municipality_id": 14 },
+            { "id": 72, "name": "LUIS HURTADO HIGUERA", "municipality_id": 14 },
+            { "id": 73, "name": "MANUEL DAGNINO", "municipality_id": 14 },
+            { "id": 74, "name": "OLEGARIO VILLALOBOS", "municipality_id": 14 },
+            { "id": 75, "name": "RAUL LEONI", "municipality_id": 14 },
+            { "id": 76, "name": "SAN ISIDRO", "municipality_id": 14 },
+            { "id": 77, "name": "SANTA LUCIA", "municipality_id": 14 },
+            { "id": 78, "name": "VENANCIO PULGAR", "municipality_id": 14 }
+        ]
+    },
+    {
+        "id": 15,
+        "name": "MIRANDA",
+        "parishes": [
+            { "id": 79, "name": "ALTAGRACIA", "municipality_id": 15 },
+            { "id": 80, "name": "ANA MARIA CAMPOS", "municipality_id": 15 },
+            { "id": 81, "name": "FARIA", "municipality_id": 15 },
+            { "id": 82, "name": "SAN ANTONIO", "municipality_id": 15 },
+            { "id": 83, "name": "SAN JOSE", "municipality_id": 15 }
+        ]
+    },
+    {
+        "id": 16,
+        "name": "ROSARIO DE PERIJA",
+        "parishes": [
+            { "id": 84, "name": "DONALDO GARCIA", "municipality_id": 16 },
+            { "id": 85, "name": "EL ROSARIO", "municipality_id": 16 },
+            { "id": 86, "name": "SIXTO ZAMBRANO", "municipality_id": 16 }
+        ]
+    },
+    {
+        "id": 17,
+        "name": "SAN FRANCISCO",
+        "parishes": [
+            { "id": 87, "name": "DOMITILA FLORES", "municipality_id": 17 },
+            { "id": 88, "name": "EL BAJO", "municipality_id": 17 },
+            { "id": 89, "name": "FRANCISCO OCHOA", "municipality_id": 17 },
+            { "id": 90, "name": "JOSE DOMINGO RUS", "municipality_id": 17 },
+            { "id": 91, "name": "LOS CORTIJOS", "municipality_id": 17 },
+            { "id": 92, "name": "MARCIAL HERNANDEZ", "municipality_id": 17 },
+            { "id": 93, "name": "SAN FRANCISCO", "municipality_id": 17 }
+        ]
+    },
+    {
+        "id": 18,
+        "name": "SANTA RITA",
+        "parishes": [
+            { "id": 94, "name": "EL MENE", "municipality_id": 18 },
+            {
+                "id": 95,
+                "name": "JOSE CENOVIO URRIBARR",
+                "municipality_id": 18
+            },
+            {
+                "id": 96,
+                "name": "PEDRO LUCAS URRIBARRI",
+                "municipality_id": 18
+            },
+            { "id": 97, "name": "SANTA RITA", "municipality_id": 18 }
+        ]
+    },
+    {
+        "id": 19,
+        "name": "SIMON BOLIVAR",
+        "parishes": [
+            { "id": 98, "name": "MANUEL MANRIQUE", "municipality_id": 19 },
+            { "id": 99, "name": "RAFAEL MARIA BARALT", "municipality_id": 19 },
+            { "id": 100, "name": "RAFAEL URDANETA", "municipality_id": 19 }
+        ]
+    },
+    {
+        "id": 20,
+        "name": "SUCRE",
+        "parishes": [
+            { "id": 101, "name": "BOBURES", "municipality_id": 20 },
+            { "id": 102, "name": "EL BATEY", "municipality_id": 20 },
+            { "id": 103, "name": "GIBRALTAR", "municipality_id": 20 },
+            { "id": 104, "name": "HERAS", "municipality_id": 20 },
+            {
+                "id": 105,
+                "name": "M. ARTURO CELESTINO A",
+                "municipality_id": 20
+            },
+            { "id": 106, "name": "ROMULO GALLEGOS", "municipality_id": 20 }
+        ]
+    },
+    {
+        "id": 21,
+        "name": "VALMORE RODRIGUEZ",
+        "parishes": [
+            { "id": 107, "name": "LA VICTORIA", "municipality_id": 21 },
+            { "id": 108, "name": "RAFAEL URDANETA", "municipality_id": 21 },
+            { "id": 109, "name": "RAUL CUENCA", "municipality_id": 21 }
+        ]
+    }
+]
